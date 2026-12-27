@@ -177,15 +177,18 @@ Therefore:
 ## Citation
 
 ```text
-@article{Chiba2025,
-  doi = {https://doi.org/10.1101/2025.11.18.688974},
-  url = {},
-  year = {2025},
-  month = {November},
-  publisher = {},
+@article{Chiba2026,
+  doi = {10.34133/csbj.0027},
+  url = {https://doi.org/10.34133/csbj.0027},
+  year = {2026},
+  month = {April},
+  publisher = {American Association for the Advancement of Science (AAAS)},
   author = {Shuntaro Chiba and Masateru Ohta and Tsutomu Yamane and Yasushi Okuno and Mitsunori Ikeguchi},
-  title = {intDesc-AbMut: Describing and understanding how antibody mutations impact their environmental interactions},
-  journal = {bioRxiv}
+  title = {{intDesc-AbMut}: A Tool for Describing and Understanding How Antibody Mutations Impact Their Environmental Interactions},
+  journal = {Computational and Structural Biotechnology Journal},
+  volume = {35},
+  number = {1},
+  pages = {0027}
 }
 ```
 
